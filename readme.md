@@ -1,1 +1,1 @@
-this is my first mini project for js
+This contains all my mini js projects 
