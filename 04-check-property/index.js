@@ -23,4 +23,7 @@ else if(mastercardbtn.checked){
 else if(paypalbtn.checked){
     paymentresult.textContent = 'you are paying with paypal';
 }
+else{
+    paymentresult.textContent = 'you must select a payment getway'
+}
 }
